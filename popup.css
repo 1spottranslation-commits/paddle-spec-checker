@@ -1,0 +1,7 @@
+body{width:320px;margin:0;padding:16px;font:14px system-ui,sans-serif;color:#14211a}
+h1{font-size:17px;color:#1e5631;margin:0 0 12px;border-bottom:3px solid #b6ff3b;padding-bottom:6px}
+label{display:flex;justify-content:space-between;align-items:center;margin:6px 0}
+input{width:100px;padding:4px}
+ul{background:#f6f9f4;padding:10px 10px 10px 26px}
+.note{color:#6b7a6e;font-size:12px}
+a{color:#1e5631}
